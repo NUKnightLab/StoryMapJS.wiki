@@ -40,3 +40,6 @@ Zach asked for a few StoryMap examples to be posted here to test against as he w
 * [Hotspots in the Souther Alps](http://provence-alpes.france3.fr/2014/02/21/carte-quels-sont-les-points-chauds-dans-les-alpes-du-sud-417567.html)
 
 *Destentor.nl*: [Fugitive Couple Surprised at Arrest](http://destentor.nl/algemeen/binnenland/voortvluchtig-stel-werd-bij-aanhouding-volkomen-verrast-1.4237821)
+
+*Public Radio International*
+* [Cesar Chavez in Delano, California] (http://www.pri.org/stories/2014-03-27/new-film-cesar-chavez-retells-start-his-movement-delano-california)
