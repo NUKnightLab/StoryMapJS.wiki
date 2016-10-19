@@ -8,6 +8,7 @@ In light of deprecation of hosting support by both Google and Dropbox, here we d
 
 ### S3
 
+### GitHub pages
 
 ### Box
 
