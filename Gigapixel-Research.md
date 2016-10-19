@@ -26,6 +26,8 @@ http://docs.aws.amazon.com/gettingstarted/latest/swh/website-hosting-intro.html
 
 http://www.zymic.com/free-web-hosting/
 
+The web hosting feature was down for maintenance when I tried it out, I'll check back on it later. -MZ
+
 ### Byet
 
 https://byet.host/free-hosting
