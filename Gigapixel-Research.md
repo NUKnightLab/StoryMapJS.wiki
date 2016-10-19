@@ -25,6 +25,8 @@ not 100% conclusive but
 
 http://docs.aws.amazon.com/gettingstarted/latest/swh/website-hosting-intro.html
 
+I'll try to set up Gigapixel hosting and documentation of how to do so for AWS next. -MZ
+
 ### Zymic
 
 http://www.zymic.com/free-web-hosting/
@@ -34,6 +36,8 @@ The web hosting feature was down for maintenance when I tried it out, I'll check
 ### Byet
 
 https://byet.host/free-hosting
+
+This site does offer web hosting, but it doesn't allow file transfers more than 9 MB, which is a lot less than the typical Gigapixel (I think), so I don't think this is a viable option either. -MZ
 
 ### Others
 
