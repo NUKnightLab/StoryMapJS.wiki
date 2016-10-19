@@ -10,6 +10,8 @@ In light of deprecation of hosting support by both Google and Dropbox, here we d
 
 ### GitHub pages
 
+Josh is writing a draft of a howto for this
+
 ### Box
 
 I doubt that Box would offer general web hosting when the other two major players in the market are shutting it down
