@@ -18,6 +18,9 @@ I doubt that Box would offer general web hosting when the other two major player
 
 https://community.box.com/t5/SMB-Forum/Hosting-a-html-static-website-using-Box/td-p/11878 
 
+I've tried setting up Gigapixel hosting on Box and none of my test Gigapixels have worked, so based on that and the lack of any documentation on hosting in searches, I'm pretty sure that Box isn't a viable option for hosting Gigapixels. -MZ 
+
+###AWS
 not 100% conclusive but
 
 http://docs.aws.amazon.com/gettingstarted/latest/swh/website-hosting-intro.html
