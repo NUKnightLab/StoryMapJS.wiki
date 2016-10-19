@@ -1,0 +1,32 @@
+In light of deprecation of hosting support by both Google and Dropbox, here we document progress toward the following:
+
+ * User documentation of gigapixel hosting options for StoryMap
+ * Updating our gigapixel examples to include those options
+
+
+## Services for consideration
+
+### S3
+
+
+### Box
+
+I doubt that Box would offer general web hosting when the other two major players in the market are shutting it down
+
+https://community.box.com/t5/SMB-Forum/Hosting-a-html-static-website-using-Box/td-p/11878 
+
+not 100% conclusive but
+
+http://docs.aws.amazon.com/gettingstarted/latest/swh/website-hosting-intro.html
+
+### Zymic
+
+http://www.zymic.com/free-web-hosting/
+
+### Byet
+
+https://byet.host/free-hosting
+
+### Others
+
+https://www.google.com/search?q=free+ftp+webspace&oq=free+ftp+webspace&aqs=chrome..69i57j0l5.4056j0j4&sourceid=chrome&ie=UTF-8
