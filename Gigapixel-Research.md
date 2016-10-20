@@ -10,7 +10,7 @@ In light of deprecation of hosting support by both Google and Dropbox, here we d
 
 ### GitHub pages
 
-Josh is writing a draft of a howto for this
+A draft for hosting through Github Pages has been submitted [here](https://github.com/NUKnightLab/StoryMapJS/pull/318).
 
 ### Box
 
