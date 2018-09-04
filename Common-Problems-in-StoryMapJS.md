@@ -13,3 +13,9 @@
  * If the problem is such that you cannot access the Share link, please be sure to authenticate via https://storymap.knightlab.com/select/, then visit this link and copy-and-paste the info from that page: https://storymap.knightlab.com/userinfo/
 
 **Note:** Including the StoryMap share link and/or your userinfo is extremely helpful for diagnosing problems and will serve to expedite your request. Again, please review the common problems below before submitting your request.
+
+## Common StoryMap issues
+
+### ERROR: storymap.knilab.com unauthorized
+
+You are trying to access StoryMap on a domain that is used for internal purposes only. The correct location for accessing the StoryMap editor is https://storymap.knightlab.com/
