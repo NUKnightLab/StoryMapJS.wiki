@@ -19,3 +19,13 @@
 ### ERROR: storymap.knilab.com unauthorized
 
 You are trying to access StoryMap on a domain that is used for internal purposes only. The correct location for accessing the StoryMap editor is https://storymap.knightlab.com/
+
+### Incorrect minimap navigation when crossing the International Date Line
+
+The fix is to manually edit the longitude values in the JSON file. If you are using the StoryMap editor, Knight Lab support will have to upload the modified file for you
+
+ * Pick an East/West hemisphere and "shift" those longitude points by 360 degrees
+ * If you are modifying points on the Eastern side (positive longitude numbers) then subtract 360 from each longitude value
+ * If you are modifying points on the Western side (negative longitude numbers) then add 360 to each longitude value
+
+Only shift points on one side or the other, not both.
