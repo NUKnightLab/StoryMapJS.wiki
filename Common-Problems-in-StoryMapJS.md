@@ -29,3 +29,11 @@ The fix is to manually edit the longitude values in the JSON file. If you are us
  * If you are modifying points on the Western side (negative longitude numbers) then add 360 to each longitude value
 
 Only shift points on one side or the other, not both.
+
+### Team / multi-user editing of a StoryMap
+
+There is not a straightforward mechanism for shared editing of a StoryMap. Generally, teams will create a separate Google account and share the password with everyone on the team. In this case, be sure that only one person is editing the StoryMap at a time. Otherwise, you will likely create conflicting edits.
+
+If you have a more pipelined editing approach, with successive edits by different users, another option would be to copy the StoryMap from one account into another to continue the edits. This approach, however, requires a bit more disciplined organization as it will result in successive copies into different accounts without changes being reflected in previous accounts.
+
+In most cases, having a single team account seems to be the best approach.
